@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Age Eligibility Checker</title>
+
+    <style>
+        body {
+            background-color: lightgreen;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding-top: 15px;
+        }
+
+        h1 {
+            color: darkgreen;
+            margin-bottom: 30px;
+        }
+
+        .checker {
+            display: flex;
+            justify-content: center;
+            gap: 5px;
+        }
+
+        input {
+            width: 540px;
+            padding: 9px;
+            font-size: 14px;
+        }
+
+        button {
+            padding: 9px 20px;
+            cursor: pointer;
+        }
+
+        #result {
+            font-size: 18px;
+            margin-top: 25px;
+        }
+
+        .student-box {
+            background-color: white;
+            width: 285px;
+            margin: 18px auto;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px gray;
+        }
+
+        .student-box h2 {
+            color: darkgreen;
+            margin-top: 10px;
+        }
+
+        .student-box p {
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Age Eligibility Checker</h1>
+
+    <div class="checker">
+        <input
+            type="number"
+            id="age"
+            placeholder="Enter your age"
+        >
+
+        <button onclick="checkAge()">Check</button>
+    </div>
+
+    <p id="result">Not Eligible to Vote (False)</p>
+
+    <div class="student-box">
+        <h2>Student List</h2>
+
+        <p>
+            Students: Tolu,Kola,Anike,Tomilola
+        </p>
+    </div>
+
+
+    <script>
+        function checkAge() {
+
+            // Get the age entered by the user
+            let age = document.getElementById("age").value;
+
+            // Check if the age is 18 or above
+            let eligible = age >= 18;
+
+            // Display the result
+            if (eligible) {
+                document.getElementById("result").textContent =
+                    "Eligible to Vote (True)";
+            } else {
+                document.getElementById("result").textContent =
+                    "Not Eligible to Vote (False)";
+            }
+        }
+    </script>
+
+</body>
+</html>

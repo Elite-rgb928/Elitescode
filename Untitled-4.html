@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Football Game</title>
+    <style>
+        /* You'd put your CSS for styling here */
+        body { font-family: sans-serif; }
+        .game-container { width: 800px; margin: 0 auto; }
+        .score-board { display: flex; justify-content: space-around; margin-bottom: 20px; }
+        .team { text-align: center; }
+        .field { border: 1px solid green; height: 400px; position: relative; }
+        .ball { width: 20px; height: 20px; background-color: white; border-radius: 50%; position: absolute; top: 190px; left: 390px; }
+        .player { width: 30px; height: 50px; background-color: blue; position: absolute; }
+        /* Add more styles for players, goals, etc. */
+    </style>
+</head>
+<body>
+
+    <div class="game-container">
+        <h1>Live Football Match</h1>
+
+        <div class="score-board">
+            <div class="team">
+                <h2>Home Team</h2>
+                <p id="home-score">0</p>
+            </div>
+            <div class="team">
+                <h2>Away Team</h2>
+                <p id="away-score">0</p>
+            </div>
+        </div>
+
+        <div class="field">
+            <div class="ball"></div>
+            <!-- Players would be added here dynamically with JavaScript -->
+            <div class="player" style="top: 100px; left: 100px; background-color: red;"></div>
+            <div class="player" style="top: 150px; left: 200px; background-color: red;"></div>
+            <div class="player" style="top: 100px; left: 600px; background-color: blue;"></div>
+            <div class="player" style="top: 150px; left: 700px; background-color: blue;"></div>
+        </div>
+
+        <div class="controls">
+            <!-- Buttons for user input would go here -->
+            <button>Pass</button>
+            <button>Shoot</button>
+        </div>
+    </div>
+
+    <script>
+        // JavaScript would go here to make the game interactive!
+        // This is where you'd handle movement, scoring, ball physics, etc.
+    </script>
+
+</body>
+</html>
